@@ -72,6 +72,10 @@ Schaeffler Group is a German global Tier 1 automotive and industrial supplier he
 
 Everything profiled for Schaeffler is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/schaeffler/](https://apis.io/providers/schaeffler/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Schaeffler API Catalog](https://apis.io/apis/schaeffler/schaeffler-api-catalog/) — APIs listed in the Schaeffler Developer Portal product catalog
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -105,21 +109,23 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.schaeffler.com/)
+- [Documentation](https://developer.schaeffler.com/)
+- [Getting started](https://developer.schaeffler.com/getting-started)
 - [Blog](https://www.schaeffler.com/en/_global/rss/rss-feed-press.jsp)
 - [GitHub](https://github.com/schaefflergroup)
 
 ## API Evangelist rating
 
-**Kin Score 6.0** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 5.1** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -144,8 +150,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/schaeffler/](https://apis.io/providers/schaeffler/).
 
